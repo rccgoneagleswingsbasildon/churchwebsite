@@ -1,0 +1,475 @@
+@charset "utf-8";
+
+body {
+	margin: 0;
+	padding: 0;
+	background-color: #000;
+	font-family: Verdana, Geneva, sans-serif;
+	line-height: 1.6;
+	font-size: 2.5vh;
+}
+
+#Menubar {
+	background-color: rgba(0,0,0,0.8);
+	backdrop-filter: blur(1px);
+	padding: 15px;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	box-shadow: 0px 5px 10px 0px rgba(255,204,51,0.66);
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	z-index: 10000; 
+}
+
+
+#Menubar a.logo {
+	padding: 0;
+	background: none !important;
+	display: block;
+}
+
+#Menubar a.logo img {
+	width: 75px !important;
+	height: auto;
+	display: block;
+}
+
+.menulinks-wrapper {
+	display: flex;
+	gap: 5px;
+	align-items: center;
+	justify-content: center;
+	margin: 0 auto; 
+	padding-right: 0; 
+}
+
+#Menubar a {
+	text-decoration: none;
+	color: #FC0;
+	padding: 15px;
+	font-size: 18px;
+	border-radius: 5px;
+	background-color: rgba(255,255,0,0.1);
+	transition: all 0.5s ease;
+	position: relative;
+}
+
+.menulinks-wrapper a:hover {
+	font-family: Verdana, Geneva, sans-serif;
+	background-color: #FFCC00; 
+	color: #333333;  
+	opacity: 1;
+}
+
+#Menubar a.logo:hover {
+	opacity: 0.8;
+}
+
+#Menubar a:not(.logo):hover::after {
+	width: 100%;
+}
+
+#paragraph {
+	text-align: center;
+	font-size: 24px;
+}
+
+.Contentarea {
+	color: #FC0;
+	padding: 10vh 10% 3vh 10%;
+	line-height: 2.5;
+	background-color: #333;
+	box-sizing: border-box;
+	margin: 0;
+	font-size: 2vh;
+	min-height: 17.5vh;
+}
+
+.profile-pic {
+    width: 500px;          
+    height: 500px;
+    border-radius: 50%;  
+    object-fit: cover;     
+    display: block;        
+    margin: 20px auto;     
+    border: 4px solid #FC0; 
+}
+
+.Contentarea a {
+	border: 2px solid #FC0;
+	padding: 20px;
+	text-decoration: none;
+	color: #FC0;
+	border-radius: 5px;
+}
+
+.Contentarea a:hover {
+	background-color: #FC0;
+	color: #333333;
+}
+
+#Welcome {
+	font-size: 24px;
+	background-color: #333333;
+	min-height: 100vh;
+}
+
+#CV {
+	background-color: #333;
+	color: #FC0;
+	font-size: 2vh;
+}
+
+#Welcome h2 {
+	line-height: 0.66;
+}
+
+#Welcome CV Logo Photo website ProductdesignProject h1 {
+	font-size: 55px;
+	letter-spacing: 7px;
+	line-height: 0.66;
+}
+
+#CV h1 {
+    font-size: 42px;
+    margin-bottom: 5px;
+}
+
+#CV h2 {
+    margin-top: 3px;
+    border-bottom: 2px solid #FC0;
+    padding-bottom: 5px;
+}
+
+.contact {
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin: 3px 0;
+}
+
+ul {
+    margin-top: 5px;
+}
+
+.job-title {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.job-header {
+    font-weight: bold;
+    margin-top: 15px;
+	border-bottom: 2px solid #FC0;
+	display: inline-block;
+}
+
+.edu-split, .downloadsplit {
+    display: flex;
+    gap: 20px;
+}
+
+.edu-left, .title {
+	width: 50%;
+    padding-right: 20px;
+    border-right: 3px solid #FC0;
+}
+
+.edu-right, .cvpdf {
+	width: 50%;
+    padding-left: 20px;
+	padding:30px;
+}
+
+
+#Photo {
+	background-color: #FC0;
+	color: #333;
+}
+
+#Photo a {
+	color: #000;
+	border: 2px solid #000;
+}
+
+#Photo a:hover {
+	background-color: #000;
+	color: #FC0;
+} 
+
+#CreativeProject {
+	background-color: #FC0;
+	color: #333;
+}
+
+#CreativeProject a {
+	color: #000;
+	border: 2px solid #000;
+}
+
+#CreativeProject a:hover {
+	background-color: #000;
+	color: #FC0;
+} 
+
+ul.skill-list {
+	display: flex;
+	margin-bottom: 25px;
+	flex-wrap: wrap;
+	column-gap: 40px;
+	row-gap: 10px;
+	padding-left: 20px;
+}
+
+.gallery-grid {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 4px;
+	margin: 30px auto 20px;
+	width: 100%;
+	max-width: 30vw;
+}
+
+.gallery-item {
+	position: relative;
+	aspect-ratio: 1 / 1;
+	overflow: hidden;
+	border-radius: 6px;
+	cursor: pointer;
+	border: 1px solid rgba(255,255,255,0.25);
+	box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+	transition: transform 0.25s ease, box-shadow 0.25s ease;
+	display: flex;
+	flex-direction: column;
+	will-change: transform;
+	max-width: 180px;
+}
+
+.gallery-item img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+	transition: transform 0.35s ease;
+}
+
+.gallery-overlay {
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 90, 80, 0.55);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	opacity: 0;
+	transition: opacity 0.25s ease;
+	border-radius: 6px;
+}
+
+.gallery-overlay span {
+	color: #fff;
+	font-family: "Madimi One", sans-serif;
+	font-size: 13px;
+	letter-spacing: 1.5px;
+	text-transform: uppercase;
+	border: 1.5px solid rgba(255,255,255,0.8);
+	padding: 5px 12px;
+	border-radius: 4px;
+}
+
+.gallery-caption {
+	font-size: 11px;
+	text-align: center;
+	padding: 4px 4px 3px;
+	color: #F0F0F0;
+	background: rgba(0,0,0,0.35);
+	border-radius: 0 0 5px 5px;
+	line-height: 1.3;
+	flex-shrink: 0;
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	opacity: 0;
+	transition: opacity 0.25s ease;
+}
+
+.gallery-item:hover .gallery-caption {
+	opacity: 1;
+}
+
+.gallery-item:hover {
+	transform: scale(1.04) translateY(-3px);
+	box-shadow: 0 10px 22px rgba(0,0,0,0.6);
+	z-index: 1;
+}
+
+.gallery-item:hover img {
+	transform: scale(1.08);
+}
+
+.gallery-item:hover .gallery-overlay {
+	opacity: 1;
+}
+
+#Welcome.Contentarea {
+    padding: 10vh 8vw 4vh 8vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: row; 
+    align-items: center;
+    justify-content: space-between; 
+    overflow: hidden; 
+    box-sizing: border-box;
+    background-color: #333333;
+    margin: 0;
+}
+
+.welcome-text-block {
+    display: flex;
+    flex-direction: column;
+    text-align: left; 
+    max-width: 48vw; 
+}
+
+#Welcome h1 {
+    font-size: 5.5vh;
+    color: #FC0;
+    margin: 0 0 1.5vh 0;
+    line-height: 1.1;
+    letter-spacing: 0.1vw;
+}
+
+#Welcome h2 {
+    font-size: 3vh;
+    color: #FC0;
+    margin: 0 0 3vh 0;
+    line-height: 1.2;
+}
+
+#Welcome #paragraph p {
+    text-align: left;
+    font-size: 2vh;
+    line-height: 1.6;
+    color: #FC0;
+    margin: 0;
+}
+
+#Welcome .profile-pic {
+    width: 44vh;          
+    height: 44vh;
+    border-radius: 50%;  
+    object-fit: cover;     
+    display: block;        
+    margin: 0; 
+    border: 0.6vh solid #FC0; 
+    flex-shrink: 0; 
+    box-shadow: 0 2vh 4vh rgba(0,0,0,0.4);
+}
+
+@media screen and (max-width: 992px) { 
+    
+    #Welcome.Contentarea {
+        flex-direction: column-reverse; 
+        justify-content: center;
+        align-items: center;
+        gap: 4vh; 
+        padding: 12vh 6vw 4vh 6vw; 
+        height: auto; 
+        min-height: 100vh;
+        overflow: visible; 
+    }
+
+    .welcome-text-block {
+        max-width: 100%; 
+        text-align: center;
+    }
+
+    #Welcome h1 {
+        font-size: 4.5vh;
+        text-align: center;
+        margin-bottom: 1vh;
+        letter-spacing: 0.2vw;
+    }
+
+    #Welcome h2 {
+        font-size: 3vh;
+        text-align: center;
+        margin-bottom: 2vh;
+    }
+
+    #Welcome #paragraph p {
+        text-align: justify; 
+        font-size: 2vh;
+        line-height: 1.5;
+    }
+
+    #Welcome .profile-pic {
+        width: 30vh;  
+        height: 30vh; 
+        margin: 0 auto;
+        border: 0.5vh solid #FC0;
+        box-shadow: 0 1.5vh 3vh rgba(0,0,0,0.4);
+    }
+}
+
+@media screen and (max-width: 600px) and (orientation: portrait) {
+	#Menubar {
+		padding: 6px;
+	}
+
+	#Menubar a.logo img {
+		width: 42px !important;
+	}
+
+	.menulinks-wrapper {
+		gap: 1px;
+	}
+
+	#Menubar a:not(.logo) {
+		padding: 7px 4px;
+		font-size: 11px;
+	}
+
+	#CV {
+		padding: 10vh 5% 3vh 5%;
+	}
+
+	ul.skill-list {
+		display: flex;
+		margin-bottom: 12.5px;
+		flex-wrap: wrap;
+		column-gap: 20px;
+		row-gap: 5px;
+		padding-left: 10px;
+	}
+
+	.edu-split, .downloadsplit {
+	    display: flex;
+	    gap: 10px;
+	}
+	
+	.edu-left, .title {
+		width: 50%;
+	    padding-right: 10px;
+	    border-right: 1.5px solid #FC0;
+	}
+	
+	.edu-right, .cvpdf {
+		width: 50%;
+	    padding-left: 10px;
+		padding:15px;
+	}
+
+	.Contentarea {
+		padding: 10vh 5% 3vh 5%;
+	}
+
+	#aboutme{
+		margin: 15.5vh 5% 3vh 5%;
+	}
+}
+	
